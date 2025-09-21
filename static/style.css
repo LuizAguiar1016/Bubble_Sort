@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-image: url('imagem_luffy.webp');  
+    background-size: cover;                   
+    background-position: center;
+    background-repeat: no-repeat;                        
+}
+
+h1 {
+    color: white;
+    margin: 50px 200px 0 200px;
+    font-size: 100px;
+    background-color: red;
+    border-radius: 75px;
+    
+}
+p {
+    color: white;
+    font-size: 50px;
+    margin: 100px 250px 0 250px;
+    background-color: red;
+    border-radius: 75px;
+}
+input {
+    padding: 10px 50px;
+    margin-top: 50px;
+    width: 200px;  
+    border-radius: 75px;
+    font-size: 16px;
+    border: 2px solid #ccc;    
+}
+
+button {
+    padding: 10px 26px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 75px;
+}
+
+button:hover {
+    background-color: #b92929;
+}
+
+.resultado {
+    color: white;
+    font-size: 40px;
+    margin: 20px 300px 0 300px;
+    background-color: red;
+
+}
